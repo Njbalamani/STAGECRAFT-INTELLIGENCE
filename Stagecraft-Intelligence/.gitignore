@@ -1,0 +1,31 @@
+# Java
+backend/target/
+*.class
+*.jar
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+ai-service/.venv/
+ai-service/artifacts/*.pkl
+.pytest_cache/
+
+# Runtime
+storage/*
+!storage/.gitkeep
+logs/
+*.log
+.env
+.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

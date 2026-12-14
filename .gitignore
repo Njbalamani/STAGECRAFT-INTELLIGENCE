@@ -1,0 +1,37 @@
+﻿# OS / tooling
+.DS_Store
+Thumbs.db
+*.log
+
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Java/Maven
+**/target/
+
+# Python
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Env/secrets
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Local runtime/storage (keep placeholder)
+Stagecraft-Intelligence/storage/*
+!Stagecraft-Intelligence/storage/.gitkeep
+
+# Local DB files
+*.mv.db
+*.trace.db

@@ -1,0 +1,72 @@
+﻿<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-label="Stagecraft Intelligence banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060a"/>
+      <stop offset="45%" stop-color="#120a24"/>
+      <stop offset="100%" stop-color="#08131f"/>
+    </linearGradient>
+    <linearGradient id="beam1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3da8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ff3da8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="beam2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="beam3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.6"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="420" fill="url(#bg)"/>
+  <rect width="1400" height="420" fill="url(#grid)"/>
+  <ellipse cx="700" cy="430" rx="620" ry="120" fill="#7c3aed" fill-opacity="0.18"/>
+  <!-- beams -->
+  <g opacity="0.9">
+    <polygon points="250,40 330,40 520,420 120,420" fill="url(#beam1)"/>
+    <polygon points="520,30 590,30 700,420 420,420" fill="url(#beam3)"/>
+    <polygon points="810,30 880,30 980,420 700,420" fill="url(#beam2)"/>
+    <polygon points="1070,40 1150,40 1280,420 880,420" fill="url(#beam1)"/>
+  </g>
+  <!-- truss -->
+  <g stroke="#8ea0c8" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <line x1="160" y1="78" x2="1240" y2="78"/><line x1="160" y1="110" x2="1240" y2="110"/>
+    <line x1="160" y1="78" x2="160" y2="110"/><line x1="1240" y1="78" x2="1240" y2="110"/>
+    <g stroke-width="1.5">
+      <line x1="200" y1="78" x2="240" y2="110"/><line x1="240" y1="78" x2="200" y2="110"/>
+      <line x1="300" y1="78" x2="340" y2="110"/><line x1="340" y1="78" x2="300" y2="110"/>
+      <line x1="400" y1="78" x2="440" y2="110"/><line x1="440" y1="78" x2="400" y2="110"/>
+      <line x1="500" y1="78" x2="540" y2="110"/><line x1="540" y1="78" x2="500" y2="110"/>
+      <line x1="600" y1="78" x2="640" y2="110"/><line x1="640" y1="78" x2="600" y2="110"/>
+      <line x1="700" y1="78" x2="740" y2="110"/><line x1="740" y1="78" x2="700" y2="110"/>
+      <line x1="800" y1="78" x2="840" y2="110"/><line x1="840" y1="78" x2="800" y2="110"/>
+      <line x1="900" y1="78" x2="940" y2="110"/><line x1="940" y1="78" x2="900" y2="110"/>
+      <line x1="1000" y1="78" x2="1040" y2="110"/><line x1="1040" y1="78" x2="1000" y2="110"/>
+      <line x1="1100" y1="78" x2="1140" y2="110"/><line x1="1140" y1="78" x2="1100" y2="110"/>
+    </g>
+  </g>
+  <!-- fixtures -->
+  <g filter="url(#glow)">
+    <circle cx="290" cy="118" r="10" fill="#ff3da8"/><circle cx="555" cy="118" r="10" fill="#a78bfa"/>
+    <circle cx="845" cy="118" r="10" fill="#22d3ee"/><circle cx="1110" cy="118" r="10" fill="#ffb020"/>
+  </g>
+  <!-- stage floor -->
+  <path d="M260 390 L1140 390 L1215 420 L185 420 Z" fill="#0d1020" stroke="#7c5cff" stroke-opacity="0.45"/>
+  <path d="M320 360 L1080 360 L1140 390 L260 390 Z" fill="#12172b" stroke="#22d3ee" stroke-opacity="0.25"/>
+  <!-- title -->
+  <text x="700" y="228" font-family="Arial Black, Segoe UI, sans-serif" font-size="72" font-weight="900" text-anchor="middle" fill="#f5f3ff" letter-spacing="4">STAGECRAFT</text>
+  <text x="700" y="282" font-family="Arial, Segoe UI, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#c4b5fd" letter-spacing="18">INTELLIGENCE</text>
+  <text x="700" y="332" font-family="Arial, Segoe UI, sans-serif" font-size="18" text-anchor="middle" fill="#93a4c8" letter-spacing="3">AI-POWERED STAGE PRODUCTION &amp; LIVE ENTERTAINMENT PLATFORM</text>
+  <!-- side labels -->
+  <g font-family="Consolas, monospace" font-size="12" fill="#8b93ab" letter-spacing="2">
+    <text x="70" y="210">3D STAGE TWIN</text><text x="70" y="232" fill="#7c5cff">LIGHTING SIM</text><text x="70" y="254">CUE STACK</text>
+    <text x="1165" y="210" text-anchor="start">AI FORECAST</text><text x="1165" y="232" fill="#22d3ee">RISK ENGINE</text><text x="1165" y="254">LIVE OPS</text>
+  </g>
+  <rect x="1" y="1" width="1398" height="418" fill="none" stroke="#7c5cff" stroke-opacity="0.35"/>
+</svg>
+</div>

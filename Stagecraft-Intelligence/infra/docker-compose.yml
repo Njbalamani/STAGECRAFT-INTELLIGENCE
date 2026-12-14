@@ -1,0 +1,76 @@
+name: stagecraft-intelligence
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: stagecraft
+      POSTGRES_USER: stagecraft
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-stagecraft}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stagecraft -d stagecraft"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    ports:
+      - "6379:6379"
+
+  ai:
+    build: ../ai-service
+    environment:
+      PORT: 8000
+    ports:
+      - "8000:8000"
+
+  backend:
+    build: ../backend
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/stagecraft
+      DB_USER: stagecraft
+      DB_PASSWORD: ${DB_PASSWORD:-stagecraft}
+      DDL_AUTO: update
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      AI_SERVICE_URL: http://ai:8000
+      STORAGE_ROOT: /app/storage
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production-please-use-a-long-random-secret}
+      SEED_ENABLED: "true"
+      CORS_ORIGINS: http://localhost:8088,http://localhost:5173
+    volumes:
+      - storage:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ai:
+        condition: service_started
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build: ../frontend
+    depends_on:
+      - backend
+    ports:
+      - "8088:80"
+
+volumes:
+  pgdata:
+  redisdata:
+  storage:
