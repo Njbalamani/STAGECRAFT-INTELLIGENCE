@@ -1,172 +1,323 @@
-﻿# STAGECRAFT INTELLIGENCE
+﻿<div align="center">
 
-<div align="center">
+<img src="Stagecraft-Intelligence/assets/branding/stagecraft-hero.png" alt="STAGECRAFT INTELLIGENCE — cinematic hero banner showing a futuristic AI-powered stage production arena" width="100%" />
 
-![Stagecraft Intelligence Banner](Stagecraft-Intelligence/assets/branding/hero-banner.svg)
+<br />
+<br />
 
-### AI-Powered Stage Production & Live Entertainment Platform
+<img src="Stagecraft-Intelligence/assets/branding/stagecraft-logo.svg" alt="Stagecraft Intelligence logo" width="420" />
 
-Plan, design, simulate, rehearse, and manage live productions from one cinematic control platform.
+# STAGECRAFT INTELLIGENCE
 
-[Explore the Platform](#platform-preview) • [Architecture](#architecture-at-a-glance) • [Quick Start](#quick-start) • [Documentation](#documentation) • [Verification](#verification)
+### THE INTELLIGENCE BEHIND EVERY GREAT SHOW
+
+**AI-Powered Stage Production & Live Entertainment Platform**
+
+<p>
+  <img alt="Java 21" src="https://img.shields.io/badge/Java-21-7c3aed?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="Spring Boot 3" src="https://img.shields.io/badge/Spring_Boot-3.3-22d3ee?style=for-the-badge&logo=springboot&logoColor=0b0b10" />
+  <img alt="React 18" src="https://img.shields.io/badge/React-18-ff4db8?style=for-the-badge&logo=react&logoColor=0b0b10" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-AI_Service-8b5cf6?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D_Stage-f5b041?style=for-the-badge&logo=threedotjs&logoColor=0b0b10" />
+  <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-e5e7eb?style=for-the-badge" />
+</p>
+
+<p>
+  <a href="#-platform"><b>Platform</b></a> •
+  <a href="#-visual-showcase"><b>Showcase</b></a> •
+  <a href="#-feature-experience"><b>Features</b></a> •
+  <a href="#-architecture"><b>Architecture</b></a> •
+  <a href="#-technology-stack"><b>Tech Stack</b></a> •
+  <a href="#-application-preview"><b>Preview</b></a> •
+  <a href="#-quick-start"><b>Quick Start</b></a> •
+  <a href="#-documentation"><b>Docs</b></a> •
+  <a href="Stagecraft-Intelligence/README.md"><b>Technical README →</b></a>
+</p>
+
+<br />
+
+<i>Plan. Design. Simulate. Rehearse. Command every show with intelligence.</i>
 
 </div>
+
+<br />
+
+<div align="center">
+  <img src="Stagecraft-Intelligence/assets/branding/stagecraft-motion.gif" alt="Animated cinematic stage lighting motion preview" width="100%" />
+  <br />
+  <sub><b>Live-motion visual identity</b> — cinematic lighting, holographic control energy, and a premium stage-command atmosphere (original generated asset).</sub>
+</div>
+
+<br />
 
 ---
 
-## Overview
+## 🎬 Platform
 
-**STAGECRAFT INTELLIGENCE** is a full-stack platform for modern stage and live-event operations. It combines production planning, stage/venue management, crew and equipment workflows, budget/risk controls, media operations, and an explainable AI decision-support layer in one role-aware workspace.
+**STAGECRAFT INTELLIGENCE** is a premium, full-stack platform for modern stage and live-entertainment operations. It brings production planning, 3D stage layout design, lighting simulation, crew/equipment coordination, rehearsals, safety workflows, budgets, media, audit, and explainable AI decision support into one cinematic command center.
 
-This repository is organized as a **landing repo**: the full application lives in [Stagecraft-Intelligence/](Stagecraft-Intelligence/).
+Built as a real working system (not a concept mockup): a **Spring Boot + PostgreSQL/H2** backend, a **FastAPI AI engine**, and a **React/TypeScript + Three.js** frontend — organized inside [Stagecraft-Intelligence/](Stagecraft-Intelligence/).
 
-> **Simulation & safety notice:** lighting previews are visual simulations (not validated photometric calculations). Venue/stage 3D views are layout visualizations (not certified safety simulations). AI outputs are advisory decision support (not certified engineering/safety assessments).
+> **Simulation & advisory notice (real capability boundary):** lighting previews are visual simulations (not validated photometric calculations). 3D stage/venue views are layout visualizations (not certified safety/rigging simulations). AI outputs are advisory decision support, not certified engineering/safety assessments.
 
-## Platform Preview
+<br />
+
+## ✨ Visual Showcase
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/illustrations/stage-production.png" alt="Stage production command visual" width="100%" /><br />
+      <b>Stage Production Command</b><br />
+      <sub>Scenes, cues, rehearsals, and live-show control flow.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/illustrations/intelligent-lighting.png" alt="Intelligent lighting simulation visual" width="100%" /><br />
+      <b>Intelligent Lighting Simulation</b><br />
+      <sub>Presets, cue stacks, DMX-modeled fixtures, visual preview.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/illustrations/futuristic-control-room.png" alt="Futuristic production control room visual" width="100%" /><br />
+      <b>Futuristic Control Room</b><br />
+      <sub>Operational visibility across production, risk, and performance.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/illustrations/entertainment-arena.png" alt="Futuristic entertainment arena visual" width="100%" /><br />
+      <b>Entertainment Arena Vision</b><br />
+      <sub>Large-scale venue planning for world-class live experiences.</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br />
+
+## 🚀 Feature Experience
+
+| | Capability | What’s real in this build |
+|---|---|---|
+| 🎭 | **Stage Production Management** | Productions with lifecycle states, timelines/scenes, rehearsals, approvals, and production dashboards. |
+| 🗓️ | **Event & Show Planning** | Venue/stage inventory, rehearsal scheduling, show metadata, upcoming activity and operational visibility. |
+| 👥 | **Crew Coordination** | Crew profiles, role/availability management, assignments, and conflict-aware scheduling support. |
+| 🎛️ | **Equipment & Asset Operations** | Equipment inventory, allocations, maintenance records, and explainable maintenance-risk scoring. |
+| 💡 | **Lighting Simulation** | Fixture/preset/cue management with a Three.js visual beam preview (simulation, not photometric certification). |
+| 🧊 | **3D Stage Designer** | Interactive stage layout workspace (React Three Fiber) with scene-graph editing and layout revisions. |
+| 🎬 | **Media Operations** | Tenant-scoped media upload/list/download/delete with metadata and local storage integration. |
+| 🧠 | **AI Decision Support** | Explainable setup-time forecast, cost-risk, conflict detection, maintenance risk, and rehearsal summarization. |
+| 📊 | **Analytics & Control** | Dashboard KPIs, budget/risk views, audit trail, role-aware access (JWT/RBAC), multi-tenant isolation. |
+
+<br />
+
+## 🏗️ Architecture
+
+<div align="center">
+  <img src="Stagecraft-Intelligence/assets/diagrams/system-architecture.png" alt="Stagecraft Intelligence system architecture diagram" width="100%" />
+</div>
+
+```mermaid
+flowchart LR
+    U[Production Team / Browser] --> FE[React + TypeScript + Vite\nThree.js 3D Stage & Lighting]
+    FE -->|REST /api + JWT| BE[Spring Boot 3 API\nRBAC • Multi-tenancy • Audit]
+    FE -->|STOMP /ws| BE
+    BE --> DB[(PostgreSQL / H2 local)]
+    BE --> FS[(Tenant Media Storage)]
+    BE -->|RestClient + fallback| AI[FastAPI AI Engine\nForecast • Risk • Conflicts • Summary]
+    AI --> ML[(sklearn models + rules)]
+```
+
+**How it flows:** the React frontend handles planning, 3D stage design, and lighting simulation; the Spring Boot backend enforces auth/tenancy and owns business workflows; the FastAPI service provides explainable AI advisory outputs; PostgreSQL/H2 and tenant storage persist operational data.
+
+<br />
+
+## 🧰 Technology Stack
 
 <div align="center">
 
-![Stagecraft login preview](Stagecraft-Intelligence/assets/screenshots/login-preview.png)
-
-*Real screenshot captured from a local headless render of the built frontend login screen (Vite build served locally).*
+| Layer | Technologies (actual) |
+|---|---|
+| **Frontend** | React 18, TypeScript, Vite 5, React Router 6, Three.js / React Three Fiber / Drei, Zustand, Recharts, Lucide |
+| **Backend** | Java 21, Spring Boot 3.3, Spring Security (JWT), Spring Data JPA, Validation, Actuator, WebSocket/STOMP, Flyway, OpenAPI |
+| **AI Engine** | Python, FastAPI, Pydantic v2, scikit-learn, numpy, pandas, uvicorn |
+| **Data** | PostgreSQL (prod/compose), H2 (local/test), tenant-scoped file storage |
+| **Infra / Delivery** | Dockerfiles, Docker Compose, Kubernetes manifest, Nginx SPA config |
+| **Testing** | JUnit 5 / MockMvc integration tests, pytest, Vite production build |
 
 </div>
 
-## What Makes It Different
+<br />
 
-- **3D stage designer** — React Three Fiber scene graph for venue/stage layout visualization and revisioned stage layouts.
-- **Lighting studio (simulation)** — fixture/preset/cue workflow with visual beam preview and explicit simulation notice.
-- **AI operations copilot** — explainable setup-time forecasting, cost-risk scoring, conflict detection, maintenance-risk scoring, and rehearsal summarization.
-- **Production control center** — productions, timelines, scenes/cues, rehearsals, approvals, budgets, vendors, crew, equipment, safety, media, audit.
-- **Enterprise-ready backend** — Spring Boot 3 / Java 21, JWT RBAC, Hibernate discriminator multi-tenancy, Flyway schema, audit logging, OpenAPI, actuator health.
-- **Deployment-ready packaging** — Dockerfiles, Docker Compose, Kubernetes manifest, local run script.
+## 🖥️ Application Preview
 
-## Architecture at a Glance
+> Real screenshots captured from the locally running application (built frontend + Spring Boot backend + AI service, seeded demo data).
 
-`mermaid
-flowchart LR
-    U[Production Team / Browser] --> FE[React + TypeScript + Vite\nThree.js Stage/Lighting UI]
-    FE -->|REST /api + JWT| BE[Spring Boot 3 API\nRBAC + Multi-tenancy + Audit]
-    FE -->|STOMP /ws| BE
-    BE --> PG[(PostgreSQL / H2 local)]
-    BE --> ST[(Tenant Storage)]
-    BE -->|RestClient| AI[FastAPI AI Service\nExplainable Forecast/Risk/Conflicts]
-    AI --> M[(Trained sklearn models\n+ rule engines)]
-`
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/screenshots/login-screen.png" alt="Stagecraft login screen" width="100%" /><br /><b>Secure Login</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/screenshots/dashboard.png" alt="Stagecraft operations dashboard" width="100%" /><br /><b>Operations Dashboard</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/screenshots/production-management.png" alt="Production management screen" width="100%" /><br /><b>Production Management</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/screenshots/event-management.png" alt="Rehearsals and event planning screen" width="100%" /><br /><b>Rehearsals / Event Planning</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/screenshots/stage-designer.png" alt="3D stage designer screen" width="100%" /><br /><b>3D Stage Designer</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="Stagecraft-Intelligence/assets/screenshots/lighting-studio.png" alt="Lighting studio simulation screen" width="100%" /><br /><b>Lighting Studio (Simulation)</b>
+    </td>
+  </tr>
+</table>
 
-More detail: [Architecture](Stagecraft-Intelligence/docs/ARCHITECTURE.md) • [inner technical README](Stagecraft-Intelligence/README.md).
+<img src="Stagecraft-Intelligence/assets/screenshots/analytics.png" alt="AI studio and analytics screen" width="100%" />
+<br /><b>AI Studio / Analytics</b>
+</div>
 
-## Module Map
+<br />
 
-| Area | Path | What it contains |
-|---|---|---|
-| Frontend app | [Stagecraft-Intelligence/frontend/](Stagecraft-Intelligence/frontend/) | React/TS/Vite UI, 3D stage scene, pages, API client |
-| Backend API | [Stagecraft-Intelligence/backend/](Stagecraft-Intelligence/backend/) | Spring Boot API, security, tenancy, domain, seed, tests |
-| AI service | [Stagecraft-Intelligence/ai-service/](Stagecraft-Intelligence/ai-service/) | FastAPI forecasting/conflict/risk/summarization |
-| Docs | [Stagecraft-Intelligence/docs/](Stagecraft-Intelligence/docs/) | Architecture, setup, deployment, testing, roadmap |
-| Infra | [Stagecraft-Intelligence/infra/](Stagecraft-Intelligence/infra/) | Docker Compose + Kubernetes manifest |
-| Scripts | [Stagecraft-Intelligence/scripts/](Stagecraft-Intelligence/scripts/) | Local run helper |
-| Domain docs | Stagecraft-Intelligence/ai-engine/, stage-management/, production-engine/, etc. | Module-level mapping to implemented code |
-
-## Quick Start
+## ⚡ Quick Start
 
 ### Prerequisites
-- Java 21, Maven 3.9+
-- Node.js 20+ / npm
+- Java 21 + Maven 3.9+
+- Node.js 20+ + npm
 - Python 3.11+
-- Docker (optional, for compose)
 
-### 1) Backend
-`powershell
+### Run locally
+
+```powershell
+# 1) Backend (Terminal 1)
 cd Stagecraft-Intelligence/backend
 mvn spring-boot:run
-`
-Backend: http://localhost:8080 (Swagger: /swagger-ui/index.html)
+# API: http://localhost:8080  |  Swagger: /swagger-ui/index.html
 
-### 2) AI service
-`powershell
+# 2) AI Service (Terminal 2)
 cd Stagecraft-Intelligence/ai-service
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 uvicorn app.main:app --host 0.0.0.0 --port 8000
-`
 
-### 3) Frontend
-`powershell
+# 3) Frontend (Terminal 3)
 cd Stagecraft-Intelligence/frontend
 npm install
 npm run dev
-`
-Frontend: http://localhost:5173
+# UI: http://localhost:5173
+```
 
-### Docker Compose
-`powershell
-cd Stagecraft-Intelligence/infra
-docker compose up --build
-`
-*Not runtime-verified in this workspace because Docker daemon was unavailable; manifests/files are included.*
+**Demo login (seeded):** dmin@stagecraft.io / Admin#2026 (tenant 
+ebula-live)
 
-## Demo Credentials (seeded local/dev)
+> Windows PowerShell note: if 
+pm.ps1 is blocked, use cmd /c npm install and cmd /c npm run dev. Full setup/troubleshooting: [Setup Guide](Stagecraft-Intelligence/docs/SETUP_GUIDE.md).
 
-| Role | Email | Password | Tenant |
-|---|---|---|---|
-| Platform Admin | dmin@stagecraft.io | Admin#2026 | 
-ebula-live |
-| Producer | producer@stagecraft.io | Producer#2026 | 
-ebula-live |
-| Lighting | lighting@stagecraft.io | Lighting#2026 | 
-ebula-live |
-| Crew Manager | crew@stagecraft.io | Crew#2026 | 
-ebula-live |
-| Safety | safety@stagecraft.io | Safety#2026 | 
-ebula-live |
-| Finance | inance@stagecraft.io | Finance#2026 | 
-ebula-live |
+<br />
 
-## Verification
+## 📚 Documentation
 
-Verified locally in this workspace:
-- Backend tests: mvn test -> **PASS** (4 tests, 0 failures) — context load, seeded workspace, tenant isolation, AI 503 fallback.
-- AI tests: python -m pytest -q -> **PASS** (5 passed).
-- Frontend: 
-pm run build -> **PASS** (Vite production build).
-- Local smoke (no Docker): backend H2 + AI uvicorn; /actuator/health UP, admin login OK, dashboard counts OK, seeded endpoint counts OK, AI forecast endpoint returned payload.
+| Document | Description |
+|---|---|
+| [Technical README](Stagecraft-Intelligence/README.md) | Full in-project technical guide (run, config, structure, notes) |
+| [Project Overview](Stagecraft-Intelligence/docs/PROJECT_OVERVIEW.md) | Vision, problem, solution, scope |
+| [Architecture](Stagecraft-Intelligence/docs/ARCHITECTURE.md) | Components, tenancy, AI flow, security |
+| [Features](Stagecraft-Intelligence/docs/FEATURES.md) | Implemented / partial / planned capability matrix |
+| [Setup Guide](Stagecraft-Intelligence/docs/SETUP_GUIDE.md) | Local setup and common issues |
+| [Deployment](Stagecraft-Intelligence/docs/DEPLOYMENT.md) | Docker / Kubernetes / production checklist |
+| [AI Engine](Stagecraft-Intelligence/docs/AI_ENGINE.md) | Models, endpoints, advisory boundaries |
+| [Testing](Stagecraft-Intelligence/docs/TESTING.md) | Test commands and verified results |
+| [Verification](Stagecraft-Intelligence/docs/VERIFICATION.md) | Workspace verification log and evidence |
+| [Screenshots](Stagecraft-Intelligence/docs/SCREENSHOTS.md) | Visual index and capture notes |
+| [Roadmap](Stagecraft-Intelligence/docs/ROADMAP.md) | Next steps and future vision |
+| [Changelog](Stagecraft-Intelligence/docs/CHANGELOG.md) | Release notes |
 
-See [VERIFICATION.md](Stagecraft-Intelligence/docs/VERIFICATION.md) and [TESTING.md](Stagecraft-Intelligence/docs/TESTING.md).
+<br />
 
-## Documentation
+## 🗂️ Project Structure
 
-- [Technical README (inside app)](Stagecraft-Intelligence/README.md)
-- [Project Overview](Stagecraft-Intelligence/docs/PROJECT_OVERVIEW.md)
-- [Architecture](Stagecraft-Intelligence/docs/ARCHITECTURE.md)
-- [Features](Stagecraft-Intelligence/docs/FEATURES.md)
-- [Setup Guide](Stagecraft-Intelligence/docs/SETUP_GUIDE.md)
-- [Deployment](Stagecraft-Intelligence/docs/DEPLOYMENT.md)
-- [AI Engine](Stagecraft-Intelligence/docs/AI_ENGINE.md)
-- [Testing](Stagecraft-Intelligence/docs/TESTING.md)
-- [Screenshots / Visuals](Stagecraft-Intelligence/docs/SCREENSHOTS.md)
-- [Roadmap](Stagecraft-Intelligence/docs/ROADMAP.md)
-- [Changelog](Stagecraft-Intelligence/docs/CHANGELOG.md)
+```text
+STAGECRAFT-INTELLIGENCE/
+├── README.md                          # Cinematic landing README (this file)
+├── LICENSE
+├── .gitignore
+└── Stagecraft-Intelligence/           # Main application
+    ├── backend/                       # Spring Boot API (Java 21, Maven)
+    ├── ai-service/                    # FastAPI AI engine (Python)
+    ├── frontend/                      # React + TypeScript + Vite + Three.js
+    ├── infra/                         # Docker Compose + Kubernetes manifests
+    ├── scripts/                       # Local run helpers
+    ├── docs/                          # Full documentation suite
+    ├── assets/
+    │   ├── branding/                  # Hero, motion GIF, logo, banners
+    │   ├── illustrations/             # Cinematic feature visuals
+    │   ├── screenshots/               # Real application screenshots
+    │   └── diagrams/                  # Architecture/workflow diagrams
+    ├── ai-engine/                     # Module map
+    ├── stage-management/              # Module map
+    ├── production-engine/             # Module map
+    ├── event-management/              # Module map
+    ├── lighting-control/              # Module map
+    ├── audio-management/              # Module map
+    ├── media-engine/                  # Module map
+    ├── database/                      # Module map
+    ├── integrations/                  # Module map
+    ├── storage/                       # Local runtime storage (gitkept)
+    ├── .env.example
+    ├── LICENSE
+    └── README.md                      # Technical README
+```
 
-## Project Status
+<br />
 
-**MVP+ / demo-ready source release.** Core platform flows, AI advisory endpoints, tests, and packaging artifacts are implemented. Hardware control integrations (real DMX/console), production cloud deploy, and full browser E2E automation are not claimed as completed.
+## ✅ Testing & Verification
 
-## Future Vision
+| Check | Command | Result (verified) |
+|---|---|---|
+| Backend integration tests | mvn test (in ackend/) | **PASS** — 4 tests, 0 failures |
+| AI service tests | python -m pytest -q (in i-service/) | **PASS** — 5 passed |
+| Frontend production build | 
+pm run build (in rontend/) | **PASS** — Vite build succeeded |
+| Local smoke (no Docker) | run backend + AI + built frontend | **PASS** — health/login/dashboard/seeded counts/AI forecast verified |
 
-- Real-time collaboration hardening (conflict-free stage edits, presence)
-- Hardware integrations (DMX/Art-Net/sACN, audio consoles) behind adapters
-- Managed object storage/CDN for media
-- SSO/SAML/OIDC enterprise identity
-- Observability stack (OpenTelemetry, metrics dashboards, SIEM export)
-- Deeper simulation calibration workflows (explicitly validated where certified)
+Details and evidence: [TESTING.md](Stagecraft-Intelligence/docs/TESTING.md) • [VERIFICATION.md](Stagecraft-Intelligence/docs/VERIFICATION.md)
 
-## Contributing / License / Author
+<br />
 
-- Contributions: open an issue/PR with a clear scope and verification notes.
-- License: [MIT](Stagecraft-Intelligence/LICENSE) — Copyright (c) 2026 N J Bala Manikantan.
-- Author: **N J Bala Manikantan** (GitHub: [Njbalamani](https://github.com/Njbalamani))
+## 🧭 Roadmap
 
----
-<div align="center"><sub>STAGECRAFT INTELLIGENCE • cinematic operations for live production teams • 2026</sub></div>
+| Implemented (real) | Next / Planned |
+|---|---|
+| Multi-tenant JWT/RBAC platform core | Browser E2E automation suite (Playwright/Cypress) |
+| 3D stage designer + layout revisions | Real-time collaboration/presence hardening |
+| Lighting simulation studio (visual) | Hardware adapters (DMX/Art-Net/sACN) — *not implemented* |
+| AI forecast/conflict/risk/summarization | SSO/OIDC + managed cloud storage adapters |
+| Docker/K8s deployment artifacts | Observability (OTel/metrics/SIEM) & production hardening |
+
+<br />
+
+## 👤 Author & License
+
+<div align="center">
+
+**N J Bala Manikantan**  
+GitHub: [@Njbalamani](https://github.com/Njbalamani)  
+License: [MIT](Stagecraft-Intelligence/LICENSE) — Copyright (c) 2026 N J Bala Manikantan
+
+<br />
+
+<img src="Stagecraft-Intelligence/assets/branding/stagecraft-banner-secondary.png" alt="Stagecraft Intelligence secondary banner" width="100%" />
+
+<sub>STAGECRAFT INTELLIGENCE • cinematic operations for live production teams • built with craft, verified with evidence.</sub>
+
+</div>
+

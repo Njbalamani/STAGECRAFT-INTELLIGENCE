@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+  <defs>
+    <style>
+      .b{fill:#12172a;stroke:#7c5cff;stroke-width:1.5;rx:14;ry:14}
+      .b2{fill:#0f1a22;stroke:#22d3ee;stroke-width:1.5;rx:14;ry:14}
+      .t{font:700 16px Arial,Segoe UI,sans-serif;fill:#f5f3ff}
+      .s{font:12px Arial,Segoe UI,sans-serif;fill:#b7c3de}
+      .a{stroke:#8ea0c8;stroke-width:1.8;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#8ea0c8"/></marker>
+  </defs>
+  <rect width="1400" height="420" fill="#0a0a14"/>
+  <text x="700" y="42" text-anchor="middle" font="800 26px Arial,Segoe UI,sans-serif" fill="#f5f3ff">STAGECRAFT INTELLIGENCE — PRODUCTION WORKFLOW</text>
+  <rect class="b" x="40" y="120" width="170" height="120"/><text class="t" x="125" y="160" text-anchor="middle">1. Plan</text><text class="s" x="125" y="188" text-anchor="middle">Production brief</text><text class="s" x="125" y="208" text-anchor="middle">Venue + timeline</text>
+  <rect class="b2" x="250" y="120" width="170" height="120"/><text class="t" x="335" y="160" text-anchor="middle">2. Design</text><text class="s" x="335" y="188" text-anchor="middle">3D stage layout</text><text class="s" x="335" y="208" text-anchor="middle">Assets + revisions</text>
+  <rect class="b" x="460" y="120" width="170" height="120"/><text class="t" x="545" y="160" text-anchor="middle">3. Light</text><text class="s" x="545" y="188" text-anchor="middle">Fixtures/presets</text><text class="s" x="545" y="208" text-anchor="middle">Cue simulation</text>
+  <rect class="b2" x="670" y="120" width="170" height="120"/><text class="t" x="755" y="160" text-anchor="middle">4. Coordinate</text><text class="s" x="755" y="188" text-anchor="middle">Crew + equipment</text><text class="s" x="755" y="208" text-anchor="middle">Vendors + budget</text>
+  <rect class="b" x="880" y="120" width="170" height="120"/><text class="t" x="965" y="160" text-anchor="middle">5. Rehearse</text><text class="s" x="965" y="188" text-anchor="middle">Notes + approvals</text><text class="s" x="965" y="208" text-anchor="middle">Safety/risk checks</text>
+  <rect class="b2" x="1090" y="120" width="170" height="120"/><text class="t" x="1175" y="160" text-anchor="middle">6. AI Assist</text><text class="s" x="1175" y="188" text-anchor="middle">Forecast/conflicts</text><text class="s" x="1175" y="208" text-anchor="middle">Risk + summary</text>
+  <rect class="b" x="560" y="300" width="280" height="80"/><text class="t" x="700" y="336" text-anchor="middle">Live Operations Command</text><text class="s" x="700" y="360" text-anchor="middle">Dashboard • Audit • Media • Realtime events</text>
+  <path class="a" d="M210,180 L250,180"/><path class="a" d="M420,180 L460,180"/><path class="a" d="M630,180 L670,180"/><path class="a" d="M840,180 L880,180"/><path class="a" d="M1050,180 L1090,180"/>
+  <path class="a" d="M335,240 L620,300"/><path class="a" d="M545,240 L660,300"/><path class="a" d="M755,240 L700,300"/><path class="a" d="M965,240 L740,300"/><path class="a" d="M1175,240 L800,300"/>
+  <text class="s" x="700" y="405" text-anchor="middle" fill="#8b93ab">Advisory AI and simulation visuals support decisions; they do not replace certified safety/photometric validation.</text>
+</svg>

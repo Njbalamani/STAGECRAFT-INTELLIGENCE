@@ -28,6 +28,18 @@ flowchart LR
 ## System Architecture Diagram
 ![System architecture](../assets/diagrams/system-architecture.svg)
 
+## Application Preview Captures
+The following are real captures from a local run of the built frontend with the Spring Boot backend and AI service running and seeded demo data:
+
+- `login-screen.png` — secure login screen
+- `dashboard.png` — operations command center
+- `production-management.png` — production management
+- `event-management.png` — rehearsals/event planning
+- `stage-designer.png` — 3D stage designer
+- `lighting-studio.png` — lighting simulation studio
+- `analytics.png` — AI Studio / analytics
+
 ## Notes on Additional Screenshots
 No additional authenticated in-app screenshots are included because no automated browser login capture was recorded during this run. The commands/results are documented in [VERIFICATION.md](VERIFICATION.md). Do not treat missing screenshots as missing functionality.
+
 

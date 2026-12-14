@@ -22,7 +22,7 @@ export function DashboardPage() {
   }
 
   const { kpis, productionHealth, upcomingRehearsals, activity, equipment, safety, crew, budgetPortfolio, disclaimers } = dashboard.data;
-  const equipmentSegments = Object.entries(equipment).slice(0, 5).map(([label, value], index) => ({
+  const equipmentSegments = Object.entries(equipment.byCategory ?? {}).slice(0, 5).map(([label, value], index) => ({
     label,
     value,
     color: ['#7c5cff', '#22d3ee', '#ff3d81', '#5cf2a4', '#ffb020'][index % 5],
